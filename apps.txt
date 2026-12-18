@@ -58,6 +58,9 @@ harper-desktop
 keyboardcleantool
 # Locks the keyboard for cleaning
 
+localsend
+# Share photos and files between nearby devices over the local network
+
 parallels
 # Parallels Desktop (Windows and Linux VMs; activated with the license key on first launch)
 

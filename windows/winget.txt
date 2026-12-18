@@ -112,6 +112,9 @@ Google.Chrome
 Google.GoogleDrive
 # Drive file sync
 
+LocalSend.LocalSend
+# Share photos and files between nearby devices over the local network
+
 Postman.Postman
 # API client
 
